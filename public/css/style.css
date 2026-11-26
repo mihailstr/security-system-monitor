@@ -1,0 +1,268 @@
+@import url('https://googleapis.com');
+
+@keyframes slideDownToCenter {
+	0% {
+		top: -300px;
+	}
+	50% {
+		top: -300px;
+	}
+	100% {
+		top: 50%;
+	}
+}
+
+body {
+	margin: 0;
+	font-family: 'Roboto', sans-serif;
+}
+header {
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	height: 45px;
+	color: #ffffff;
+	background-color: #1e3a8a;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+	z-index: 505;
+}
+.menu-item-group, .menu-item-title {
+	display: flex;
+	height: 45px;
+}
+.menu-item-title {
+	align-items: center;
+}
+.menu-item {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 45px;
+	height: 45px;
+}
+.menu-item:hover {
+	background-color: #00008a;
+}
+.menu-item svg {
+	margin-top: 4px;
+	fill: #ffffff;
+	width: 24px;
+	height: 24px;
+	cursor: pointer;
+}
+.menu-item a {
+	color: #ffffff;
+	text-decoration: none;
+}
+.loginform {
+	width: 400px;
+	height: 300px;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background-color: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+	padding: 10px 50px;
+	box-sizing: border-box;
+	z-index: 495;
+	animation: slideDownToCenter 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.loginform_big1 {
+	height: 450px;
+}
+.loginform h2 {
+	width: 100%;
+	text-align: center;
+}
+.loginform ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	color: #ff0000;
+}
+.loginform form {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.loginform form label {
+	display: block;
+}
+.loginform form > div {
+	width: 100%;
+}
+.loginform form input {
+	width: 100%;
+	height: 35px;
+	margin-bottom: 10px;
+	padding: 3px 8px;
+	font-size: 25px;
+	border: 1px solid #888888;
+	border-radius: 5px;
+	box-sizing: border-box;
+}
+.loginform form button {
+	width: 150px;
+	height: 35px;
+	color: #ffffff;
+	background-color: #1e3a8a;
+	border-radius: 5px;
+	font-size: 0.8em;
+	cursor: pointer;
+}
+.loginform form .auth_register {
+	width: 150px;
+	height: 35px;
+	background-color: #1e3a8a;
+	border-radius: 5px;
+}
+.loginform form .auth_register:hover, .loginform form button:hover {
+	background-color: #00008a;
+}
+.loginform form a {
+	display: block;
+	width: 100%;
+	margin-top: 10px;
+	color: #ffffff;
+	text-align: center;
+	text-decoration: none;
+	font-size: 0.8em;
+}
+.auth_btns {
+	display: flex;
+	width: 100%;
+	margin-top: 10px;
+	justify-content: center;
+	gap: 8px;
+}
+.no_bg svg {
+	border: 1px solid #000000;
+	background-color: #f8fafc;
+	background-image:
+		linear-gradient(to right, rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+		linear-gradient(to right, rgba(15, 23, 42, 0.14) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(15, 23, 42, 0.14) 1px, transparent 1px);
+	background-size: 16px 16px, 16px 16px, 80px 80px, 80px 80px;
+}
+.schemesmenu {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	min-height: calc(100vh - 50px);
+}
+.schemesmenu-items {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 5px;
+	width: 360px;
+	width: calc(100vw/2);
+}
+.schemesmenu-item {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 150px;
+	width: calc(100vw/4 - 10px);
+	height: 45px;
+	background-color: #1e3a8a;
+	border-radius: 5px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.schemesmenu-item a {
+	color: #ffffff;
+	text-decoration: none;
+}
+.schemesmenu-item:hover {
+	background-color: #00008a;
+}
+.changepage {
+	display:flex;
+	margin: 40px 10vw;
+}
+.changepage > div {
+	width: 230px;
+}
+.changepage > div > label:not(.labelstr) {
+	display: block;
+	font-size: 0.8em;
+}
+.changepage > div > input[type="text"], .changepage > div > select {
+	width: 200px;
+	height: 35px;
+	padding: 3px 8px;
+	font-size: 25px;
+	border: 1px solid #888888;
+	border-radius: 5px;
+}
+.changepage > div.wide {
+	width: 100%;
+}
+.changepage > div.wide > input[type="text"], .changepage > div.wide > select {
+	width: 100%;
+}
+.labelstr {
+	margin-top: 25px;
+}
+.changepage > div > input[type="radio"] {
+	appearance: none;
+	width: 24px;
+	height: 24px;
+	border: 2px solid #888888;
+	border-radius: 50%;
+	display: inline-grid;
+	place-content: center;
+}
+.changepage > div > input[type="radio"]:checked::before {
+	content: "";
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background-color: #888888;
+	place-content: center;
+}
+input[type="file"] {
+	position: absolute;
+	opacity: 0;
+	z-index: -1;
+}
+.input_type_file {
+	display: inline-block;
+	width: 100%;
+	height: 35px;
+	margin-bottom: 10px;
+	padding: 3px 8px;
+	font-size: 25px;
+	border: 1px solid #888888;
+	border-radius: 5px;
+	box-sizing: border-box;
+	cursor: pointer;
+}
+input[type="submit"], input[type="button"] {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 150px;
+	width: calc(100vw/4 - 10px);
+	height: 45px;
+	color: #ffffff;
+	background-color: #1e3a8a;
+	border-radius: 5px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+	cursor: pointer;
+}
+.scheme {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100vh;
+	height: calc(100vh - 50px);
+}
